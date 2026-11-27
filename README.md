@@ -1,12 +1,7 @@
-# MORI demo shop
+# MORI demo
 
-Static website prototype for GitHub Pages. No build process or server required.
+Страничка сайта для проекта! 
 
 ## Publish
-1. Create a GitHub repository and upload the contents of this folder (including `assets/`).
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Choose `main` and `/ (root)`, then Save.
-5. Wait for the deployment and open the Pages URL.
 
-Interactive features: catalog add-to-cart, cart remove and total, simple box builder, search, responsive mobile menu. Checkout is intentionally a demo and no payment or shipping service is connected.
+Интерактивные функции: добавление товаров в корзину, удаление товаров из корзины, расчет общей стоимости, поиск, адаптивное мобильное меню. 
